@@ -3989,16 +3989,6 @@ Rajeen TV,https://www.globalfreetv.com/channels/RajeenTV.ps
 Watar TV,https://www.globalfreetv.com/channels/WatarTV.ps
 Wattan TV,https://www.globalfreetv.com/channels/WattanTV.ps
 
-中国,#genre#
-Bread TV,https://www.globalfreetv.com/channels/BreadTV.cn
-CCTV+ 1,https://www.globalfreetv.com/channels/CCTVPlus1.cn
-CCTV+ 2,https://www.globalfreetv.com/channels/CCTVPlus2.cn
-CGTN,https://www.globalfreetv.com/channels/CGTN.cn
-Chuzhou News Channel,https://www.globalfreetv.com/channels/ChuzhouNewsChannel.cn
-Chuzhou Public Channel,https://www.globalfreetv.com/channels/ChuzhouPublicChannel.cn
-Chuzhou Science & Education Channel,https://www.globalfreetv.com/channels/ChuzhouScienceEducationChannel.cn
-Tongzhou TV,https://www.globalfreetv.com/channels/TongzhouTV.cn
-
 克罗地亚,#genre#
 CMC TV,https://www.globalfreetv.com/channels/CMCTV.hr
 HRT 1,https://www.globalfreetv.com/channels/HRT1.hr
